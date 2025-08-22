@@ -11,7 +11,7 @@ const AppContent = () => {
       const formData = new FormData();
       formData.append("document", file);
 
-      const response = await fetch("http://localhost:3000/upload", {
+      const response = await fetch("https://billsage-backend.vercel.app/upload", {
         method: "POST",
         body: formData,
       });
@@ -38,7 +38,7 @@ const AppContent = () => {
 
   async function updateInvoiceData(invoiceId, formData) {
     try {
-      const response = await fetch(`http://localhost:3000/update/${invoiceId}`, {
+      const response = await fetch(`https://billsage-backend.vercel.app/update/${invoiceId}`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

@@ -72,7 +72,7 @@ const Home = () => {
 
     setIsVisibleForm(false);
 
-    const res = await fetch(`http://localhost:3000/summary/${invoiceData._id}`, { method: "POST" });
+    const res = await fetch(`https://billsage-backend.vercel.app/summary/${invoiceData._id}`, { method: "POST" });
       const data = await res.json();
       setAiSummary(data.aiSummary || "No summary generated.");
 
